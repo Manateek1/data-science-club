@@ -887,6 +887,23 @@
   font-size: .64rem;
   letter-spacing: .09em;
 }
+
+.leader-grid-compact {
+  margin: 12px auto 0;
+  width: 94%;
+}
+
+.leader-grid-compact .leader-card {
+  min-height: 98px;
+  padding: 12px;
+}
+
+.leader-grid-compact .leader-photo {
+  flex-basis: 56px;
+  width: 56px;
+  height: 56px;
+}
+
 .faq.event-section {
   padding: clamp(72px, 8vw, 104px) 24px;
   background: #f5f3ef;
@@ -1353,6 +1370,21 @@
     flex-basis: 60px;
     width: 60px;
     height: 60px;
+  }
+
+  .leader-grid-compact {
+    margin-top: 9px;
+    width: 100%;
+  }
+
+  .leader-grid-compact .leader-card {
+    min-height: 84px;
+  }
+
+  .leader-grid-compact .leader-photo {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
   }
 
   .faq.event-section {
