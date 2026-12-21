@@ -8,6 +8,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
+        datafest: fileURLToPath(new URL('./datafest.html', import.meta.url)),
         judge: fileURLToPath(new URL('./judge.html', import.meta.url)),
         sponsor: fileURLToPath(new URL('./sponsor.html', import.meta.url)),
       },

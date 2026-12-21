@@ -1,0 +1,151 @@
+/* Shared club and event recap pages */
+.club-site {
+  --ink: #10213f;
+  --muted: #455571;
+  --blue: #154fdf;
+  --wash: #f4f8ff;
+  --rule: #dce5f4;
+  color: var(--ink);
+}
+.club-site .section-shell,
+.club-site .site-footer { width: min(1180px, 88%); }
+.club-site .event-section { padding: clamp(64px, 7vw, 104px) 0; }
+.club-site :is(section, main, details, #prizes) { scroll-margin-top: 94px; }
+.club-bar {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  border-bottom: 1px solid #e6ebf5;
+  background: #fff;
+}
+.club-bar .section-shell, .club-bar nav, .club-brand, .club-actions,
+.club-site .button, .contact-link, .text-link, .meeting-facts, .meeting-facts span {
+  display: flex;
+  align-items: center;
+}
+.club-bar .section-shell { min-height: 84px; justify-content: space-between; }
+.club-bar a, .text-link, .return-link { text-decoration: none; }
+.club-brand { gap: 11px; font-weight: 700; line-height: 1.16; letter-spacing: -.035em; }
+.club-bar nav { gap: clamp(22px, 3vw, 52px); }
+.club-bar nav a { font-size: .94rem; font-weight: 500; padding: 10px 0; }
+.club-bar nav a:is(:hover, [aria-current]), .return-link:hover { color: var(--blue); }
+.club-bar nav a[aria-current] { box-shadow: inset 0 -2px; }
+.contact-link, .club-site .button, .text-link {
+  display: inline-flex;
+  width: fit-content;
+  gap: 12px;
+  font-weight: 600;
+  font-size: .96rem;
+  line-height: 1.4;
+}
+.contact-link { border: 1px solid #c7d5ec; padding: 10px 19px; border-radius: 30px; }
+.contact-link:hover { border-color: var(--blue); color: var(--blue); }
+.club-actions { gap: 30px; flex-wrap: wrap; margin-top: 36px; }
+.club-site .button { padding: 15px 25px; }
+.club-actions span, .contact-link span, .recap-strip .button span { font: 1.34em/1 Arial, sans-serif; }
+.text-link { color: var(--blue); }
+.text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.club-hero {
+  isolation: isolate;
+  position: relative;
+  background: linear-gradient(110deg,#fff 23%,#f1f6ff);
+  border-bottom: 1px solid var(--rule);
+  padding: clamp(86px, 8.4vw, 143px) 0;
+}
+.wave { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.club-hero .section-kicker { display: flex; align-items: center; gap: 13px; margin-bottom: 22px; }
+.club-hero .section-kicker::before { content: ""; height: 2px; width: 34px; background: currentColor; }
+.club-site h1 { font-size: clamp(52px, 5.7vw, 80px); line-height: 1.07; letter-spacing: -.047em; word-spacing: .045em; }
+@media (min-width: 901px) { .recap-hero h1 { font-size: min(5.35vw, 73px); } }
+.club-site h1 span { color: var(--blue); }
+.club-hero h1 span { display: block; }
+.club-hero h1 span::after {
+  content: "";
+  display: inline-block;
+  width: .057em;
+  height: .88em;
+  background: currentColor;
+  margin-left: .085em;
+  vertical-align: -.045em;
+}
+.club-intro {
+  font-size: clamp(1rem, 1.35vw, 1.18rem);
+  line-height: 1.72;
+  max-width: min(47vw, 550px);
+  color: var(--muted);
+  margin: 0;
+}
+.meeting-facts { margin-top: 26px; font-weight: 600; gap: 22px; }
+.meeting-facts span { gap: 9px; }
+.meeting-facts span + span { padding-left: 22px; border-left: 1px solid #bfcee4; }
+.meeting-facts svg { height: 21px; width: 21px; fill: none; stroke: var(--blue); stroke-width: 1.85; stroke-linecap: round; }
+.club-split { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(32px, 6vw, 90px); }
+.club-photo { width: 100%; height: auto; display: block; border-radius: 22px; }
+.club-split .section-heading { margin: 0; }
+.club-site .section-heading h2 { font-size: clamp(2rem,3.35vw,3.1rem); line-height: 1.14; }
+.club-site .section-lede { margin-top: 20px; color: var(--muted); }
+.examples { margin: 26px 0 0; }
+.examples dt, .visit-info h3, .results h3 { margin: 0; font-size: 1.12rem; font-weight: 600; }
+.examples dd, .visit-info p, #prizes p { margin: 4px 0 0; line-height: 1.65; font-size: .97rem; color: var(--muted); }
+.examples dd + dt { border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 16px; }
+.visit, .recap-strip, .recap-hero { background: var(--wash); }
+.visit-info { border-left: 1px solid #c4d3eb; padding-left: 12%; }
+.visit-info p { margin-bottom: 20px; }
+.recap-strip .button { margin-top: 24px; }
+.club-site .site-footer { padding: 28px 0; background: #fff; }
+.return-link { flex-shrink: 0; font-size: .88rem; font-weight: 600; }
+.club-site .photo-grid .photo-feature { grid-column: auto; grid-row: auto; grid-template-rows: auto 1fr; }
+.club-site .photo-grid .photo-feature img { height: auto; }
+.club-site .photo-grid { grid-template-columns: repeat(6, 1fr); }
+.club-site .photo-grid figure { grid-column: span 2; }
+.club-site .photo-grid figure:nth-child(-n+2) { grid-column: span 3; }
+.podium { padding: 0; margin: 0 0 44px; list-style: none; display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+.podium li { color: var(--blue); font-weight: 600; padding: 18px 0; border-block: 1px solid var(--rule); }
+.podium strong { display: block; font-size: clamp(1.4rem, 2.5vw, 2.1rem); letter-spacing: -.035em; color: var(--ink); }
+.honors { display: grid; grid-template-columns: auto 1fr; gap: 14px; margin: 0; font-size: .94rem; }
+.honors dt { color: var(--muted); }
+.honors dd { margin: 0; font-weight: 600; text-align: right; }
+#prizes p { margin-top: 12px; }
+.archive { padding: 32px 0; }
+.archive details { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.archive summary { cursor: pointer; font-weight: 600; }
+.archive ol { list-style: none; padding: 0; }
+@media (max-width: 900px) {
+  .club-bar nav { gap: 18px; }
+  .club-bar nav a, .contact-link { font-size: .85rem; }
+  .club-brand { font-size: .85rem; }
+  .club-split { grid-template-columns: 1fr; }
+  .club-projects .club-photo { order: 1; }
+  .club-site .section-lede { max-width: none; }
+  .visit-info { padding: 0; border: 0; }
+  .club-site .section-shell, .club-site .site-footer { width: 90%; }
+}
+@media (max-width: 760px) {
+  .club-bar .section-shell { flex-wrap: wrap; padding-top: 12px; }
+  .club-brand img { width: 37px; height: 37px; }
+  .club-bar nav { order: 1; width: 100%; justify-content: space-between; margin-top: 5px; gap: 4px; }
+  .club-bar nav a { font-size: clamp(.76rem,3.35vw,.92rem); }
+  .contact-link { padding: 8px 12px; gap: 6px; font-size: .8rem; }
+  .club-site :is(section, main, details, #prizes) { scroll-margin-top: 110px; }
+  .club-hero { padding: 56px 0 clamp(150px,37vw,210px); }
+  .club-site h1 { font-size: 9.35vw; }
+  .club-intro { max-width: 34em; }
+  .meeting-facts { gap: 12px; font-size: .88rem; }
+  .meeting-facts span { gap: 6px; }
+  .meeting-facts span + span { padding-left: 12px; }
+  .club-actions { gap: 18px; margin-top: 26px; }
+  .club-site .button, .text-link { font-size: .88rem; gap: 7px; }
+  .club-site .button { padding: 13px 17px; }
+  .podium { grid-template-columns: 1fr; gap: 0; margin-bottom: 28px; }
+  .podium li { display: flex; align-items: center; justify-content: space-between; border-bottom: 0; }
+  .honors { grid-template-columns: 1fr 1fr; font-size: .85rem; }
+  .club-site .photo-grid figure:nth-child(n) { grid-column: span 3; }
+  .club-site .photo-grid figure:first-child { grid-column: 1 / -1; }
+  .club-site .site-footer { flex-direction: column; align-items: start; }
+}
+@media (max-width: 370px) {
+  .club-brand { font-size: .72rem; gap: 5px; }
+  .club-actions { gap: 12px; }
+  .meeting-facts { font-size: .79rem; }
+}
