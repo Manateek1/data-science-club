@@ -1,7 +1,11 @@
 // Bookmarks from the 2026 event homepage still point to the right section.
-if (['#schedule', '#awards', '#photos', '#prizes', '#sponsors', '#faq'].includes(location.hash)) {
-  location.replace('/datafest' + location.hash);
+function openEventBookmark() {
+  if (['#schedule', '#awards', '#photos', '#prizes', '#sponsors', '#faq'].includes(location.hash)) {
+    location.replace('/datafest' + location.hash);
+  }
 }
+openEventBookmark();
+window.addEventListener('hashchange', openEventBookmark);
 
 // Draw a wireframe surface at the hero's own size, including on high-DPI displays.
 const canvas = document.querySelector('.wave');
