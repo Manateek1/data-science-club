@@ -1,0 +1,47 @@
+.datacoin {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.datacoin .club-hero {
+  display: grid;
+  align-items: center;
+  padding: clamp(60px, 8vw, 120px) 0;
+}
+
+.datacoin main .section-shell {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+}
+
+.datacoin .club-hero h1 {
+  margin: 0;
+  font-size: min(9.25vw, 124px);
+}
+
+.datacoin .club-hero h1 span { display: inline; }
+
+.coin-mark {
+  justify-self: center;
+  width: min(24vw, 314px);
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 5px 0 #c9dafa, 0 26px 54px #103c9938;
+}
+
+.datacoin .site-footer { border: 0; }
+
+@media (max-width: 760px) {
+  .datacoin main .section-shell {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: clamp(38px, 10vw, 66px);
+  }
+
+  .datacoin .club-hero .section-kicker { justify-content: center; margin-bottom: 14px; }
+  .datacoin .club-hero .section-kicker::after { content: ""; width: 34px; height: 2px; background: currentColor; }
+  .datacoin .club-hero h1 { font-size: min(15vw, 86px); }
+  .coin-mark { width: min(51vw, 238px); }
+}
