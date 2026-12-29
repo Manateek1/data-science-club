@@ -5,7 +5,7 @@
   "name": "acalanes-data-fest",
   "private": true,
   "scripts": {
-    "build": "vite build",
+    "build": "node --test test/datacoin-assets.test.js && vite build",
     "dev": "vite",
     "preview": "vite preview",
     "test": "node --test",
